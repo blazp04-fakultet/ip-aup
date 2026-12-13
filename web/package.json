@@ -9,9 +9,11 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@starko-one/sdk": "0.1.0-beta.1",
     "vue": "^3.4.38"
   },
   "devDependencies": {
+    "@types/node": "^22.20.8",
     "@vitejs/plugin-vue": "^5.1.3",
     "autoprefixer": "^10.4.16",
     "postcss": "^8.4.31",
