@@ -68,7 +68,7 @@
             </svg>
           </div>
           <h3 class="text-xl font-semibold text-white mb-2">24/7 Podrška</h3>
-          <p class="text-slate-300">Naš tim stručnjaka je uvijek tu da ti pomoću sa integracijom i problemima.</p>
+          <p class="text-slate-300">Naš tim stručnjaka je uvijek tu da ti pomogne s integracijom i problemima.</p>
         </div>
       </div>
     </div>

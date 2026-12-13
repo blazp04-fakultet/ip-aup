@@ -1,5 +1,9 @@
+<script setup lang="ts">
+const year = new Date().getFullYear()
+</script>
+
 <template>
-  <footer class="bg-slate-900 border-t border-slate-800 py-12 px-4 sm:px-6 lg:px-8">
+  <footer id="contact" class="bg-slate-900 border-t border-slate-800 py-12 px-4 sm:px-6 lg:px-8">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
         <!-- Company Info -->
@@ -13,6 +17,9 @@
           </div>
           <p class="text-slate-400 mb-4 max-w-md">
             Jedini AI API koji ti treba. Pristupaj svim vodećim AI modelima preko jednog jednostavnog API-ja.
+          </p>
+          <p class="text-slate-300 mb-4 max-w-md">
+            Imaš pitanje? Piši nam u chatu u donjem desnom kutu, odgovaramo brzo.
           </p>
           <div class="flex space-x-4">
             <a href="#" class="text-slate-400 hover:text-white transition-colors">
@@ -40,10 +47,10 @@
         <div>
           <h4 class="text-white font-semibold mb-4">Proizvod</h4>
           <ul class="space-y-2">
-            <li><a href="#" class="text-slate-400 hover:text-white transition-colors">Features</a></li>
-            <li><a href="#" class="text-slate-400 hover:text-white transition-colors">Pricing</a></li>
-            <li><a href="#" class="text-slate-400 hover:text-white transition-colors">Dokumentacija</a></li>
-            <li><a href="#" class="text-slate-400 hover:text-white transition-colors">API Reference</a></li>
+            <li><a href="#features" class="text-slate-400 hover:text-white transition-colors">Features</a></li>
+            <li><a href="#pricing" class="text-slate-400 hover:text-white transition-colors">Pricing</a></li>
+            <li><a href="#docs" class="text-slate-400 hover:text-white transition-colors">Dokumentacija</a></li>
+            <li><a href="#docs" class="text-slate-400 hover:text-white transition-colors">API Reference</a></li>
           </ul>
         </div>
 
@@ -51,9 +58,9 @@
         <div>
           <h4 class="text-white font-semibold mb-4">Podrška</h4>
           <ul class="space-y-2">
-            <li><a href="#" class="text-slate-400 hover:text-white transition-colors">Help Center</a></li>
+            <li><a href="#contact" class="text-slate-400 hover:text-white transition-colors">Help Center</a></li>
             <li><a href="#" class="text-slate-400 hover:text-white transition-colors">Status</a></li>
-            <li><a href="#" class="text-slate-400 hover:text-white transition-colors">Kontakt</a></li>
+            <li><a href="#contact" class="text-slate-400 hover:text-white transition-colors">Kontakt</a></li>
             <li><a href="#" class="text-slate-400 hover:text-white transition-colors">Community</a></li>
           </ul>
         </div>
@@ -61,7 +68,7 @@
 
       <div class="border-t border-slate-800 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
         <p class="text-slate-400 text-sm">
-          © 2025 LLMBridge. Sva prava zadržana.
+          © {{ year }} LLMBridge. Sva prava zadržana.
         </p>
         <div class="flex space-x-6 mt-4 md:mt-0">
           <a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">Privacy Policy</a>
