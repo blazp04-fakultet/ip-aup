@@ -9,5 +9,13 @@
   <body>
     <div id="app"></div>
     <script type="module" src="/src/main.ts"></script>
+    <script src="https://chat.starko.one/widget.js" defer></script>
+    <script>
+      window.addEventListener('load', function () {
+        window.Widget.init({
+          props: { clientKey: "e28e3826-67e3-44dd-b171-9d64e8924e19" }
+        });
+      });
+    </script>
   </body>
 </html>
